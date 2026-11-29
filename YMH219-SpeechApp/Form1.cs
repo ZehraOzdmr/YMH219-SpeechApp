@@ -133,12 +133,11 @@ public partial class Form1 : Form
         };
 
         Label lblLang = new Label { Text = "Dil:", AutoSize = true, Location = new Point(10, 32) };
-        cmbLanguage = new ComboBox { Location = new Point(45, 28), Width = 300, DropDownStyle = ComboBoxStyle.DropDownList };
-        btnListen = new Button { Text = "Dinlemeyi Başlat", Location = new Point(360, 25), Size = new Size(130, 30) };
-        btnStopListen = new Button { Text = "Dinlemeyi Durdur", Location = new Point(498, 25), Size = new Size(130, 30) };
-
+        cmbLanguage = new ComboBox { Location = new Point(45, 28), Width = 330, DropDownStyle = ComboBoxStyle.DropDownList };
+        btnListen = new Button { Text = "Dinlemeyi Başlat", Location = new Point(385, 25), Size = new Size(150, 30) };
+        btnStopListen = new Button { Text = "Dinlemeyi Durdur", Location = new Point(543, 25), Size = new Size(150, 30) };
         Label lblMic = new Label { Text = "Mikrofon:", AutoSize = true, Location = new Point(10, 68) };
-        progressMic = new ProgressBar { Location = new Point(75, 66), Size = new Size(250, 18), Minimum = 0, Maximum = 100 };
+        progressMic = new ProgressBar { Location = new Point(100, 66), Size = new Size(250, 18), Minimum = 0, Maximum = 100 };
 
         lstTranscript = new ListBox
         {
